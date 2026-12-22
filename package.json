@@ -11,8 +11,8 @@
     "test": "npm run build-example && ava ./test/*-test.mjs --verbose"
   },
   "devDependencies": {
-    "ava": "8.6.0",
-    "puppeteer": "25.19.0",
+    "ava": "8.6.1",
+    "puppeteer": "26.3.0",
     "static-server": "2.2.1"
   },
   "repository": {
